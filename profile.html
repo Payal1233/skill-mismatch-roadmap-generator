@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h2 class="logo">Skill Mismatch</h2>
+    <ul>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="index.html#roadmap">Roadmap</a></li>
+        <li><a href="assessment.html">Assessment</a></li>
+    </ul>
+</nav>
+
+<div class="profile-container">
+
+    <div class="profile-card">
+        
+        <!-- ⭐ PROFILE PHOTO (NOW EDITABLE) -->
+        <img id="profilePic" src="https://i.pravatar.cc/150" class="avatar">
+
+        <!-- Hidden File Input -->
+        <input type="file" id="profilePicInput" accept="image/*" style="display:none;" onchange="uploadPic(event)">
+
+        <!-- Change Photo Button -->
+        <button class="edit-photo-btn" onclick="document.getElementById('profilePicInput').click()">Change Photo</button>
+
+        <h2 id="pName">User Name</h2>
+        <p id="pEmail">email@example.com</p>
+
+        <div class="badge" id="pBadge">Beginner</div>
+
+        <div class="info-box">
+            <p><strong>Career Goal:</strong> <span id="pGoal">—</span></p>
+            <p><strong>Industry:</strong> <span id="pIndustry">—</span></p>
+            <p><strong>Last Score:</strong> <span id="pScore">0%</span></p>
+        </div>
+
+        <button class="edit-btn" onclick="openEdit()">Edit Profile</button>
+
+    </div>
+</div>
+
+
+<!-- ⭐ EDIT POPUP BOX -->
+<div class="popup" id="editPopup">
+
+    <div class="popup-content">
+
+        <h2>Edit Profile</h2>
+
+        <label>Full Name</label>
+        <input id="editName" type="text">
+
+        <label>Email</label>
+        <input id="editEmail" type="email">
+
+        <label>Career Goal</label>
+        <input id="editGoal" type="text">
+
+        <label>Industry</label>
+        <input id="editIndustry" type="text">
+
+        <div class="popup-btns">
+            <button class="save-btn" onclick="saveProfile()">Save</button>
+            <button class="close-btn" onclick="closeEdit()">Cancel</button>
+        </div>
+
+    </div>
+</div>
+
+<script src="profile.js"></script>
+</body>
+</html>

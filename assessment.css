@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    color: white;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 25px;
+}
+
+/* Back Button */
+.back-btn {
+    padding: 8px 15px;
+    background: #fff;
+    color: #1f1c2c;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Section */
+.assessment-section {
+    max-width: 750px;
+    margin: auto;
+    padding: 20px;
+}
+
+.assessment-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Animated Circle */
+.circle-box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.circle {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background: conic-gradient(#fff 0%, rgba(255,255,255,0.2) 0%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner-circle {
+    height: 110px;
+    width: 110px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#circleValue {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* Question Cards */
+.question-card {
+    background: rgba(255,255,255,0.15);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.question-card:hover {
+    transform: scale(1.02);
+}
+
+/* Submit Button */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #fff;
+    color: #1f1c2c;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+/* Result Popup */
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    backdrop-filter: blur(5px);
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+
+.popup-content {
+    background: white;
+    color: #1f1c2c;
+    padding: 25px;
+    border-radius: 12px;
+    width: 80%;
+    max-width: 350px;
+    text-align: center;
+}
+
+.popup-content button {
+    padding: 10px 20px;
+    background: #1f1c2c;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}

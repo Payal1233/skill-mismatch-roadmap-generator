@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skill Mismatch Roadmap Generator</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="chatbot.css" />
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+   <nav class="navbar">
+    <h2 class="logo">Skill Mismatch</h2>
+    <ul>
+        <li><a onclick="showPage('home')">Home</a></li>
+        <li><a onclick="showPage('roadmap')">Roadmap</a></li>
+        <a href="assessment.html">Assessment</a>
+
+
+        <!-- ADD THIS LINE -->
+        <li><a href="auth.html">Login</a></li>
+    </ul>
+</nav>
+
+
+    <!-- HOME PAGE -->
+<section id="home" class="page active home-section">
+
+    <div class="hero">
+        <h1 class="hero-title">Skill Mismatch Roadmap Generator</h1>
+        <p class="hero-subtitle">
+            Identify your skill gaps, get personalized roadmaps, and grow your career with AI support.
+        </p>
+
+        <button class="hero-btn" onclick="showPage('roadmap')">
+            Generate My Roadmap 🚀
+        </button>
+    </div>
+
+    <div class="features">
+        <h2>Why Choose Us?</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <h3>🎯 Personalized Roadmap</h3>
+                <p>Get a learning path tailored to your skill level & career goals.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🤖 AI Performance Testing</h3>
+                <p>AI analyzes your learning progress and suggests improvements.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>📊 Skill Gap Analysis</h3>
+                <p>Find out exactly which skills you lack and how to improve.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>💬 AI Chatbot Help</h3>
+                <p>Ask the AI chatbot anything related to career or skills.</p>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+
+   <!-- MODERN ROADMAP PAGE -->
+<section id="roadmap" class="page roadmap-section">
+
+    <div class="roadmap-container">
+
+        <h1 class="roadmap-title">Generate Your Personalized Roadmap</h1>
+        <p class="roadmap-subtitle">Enter your career details and let AI create your learning journey.</p>
+
+        <div class="roadmap-card">
+
+            <label class="input-label">🎯 Career Goal</label>
+            <input type="text" id="goalInput" class="input-box" placeholder="e.g. Frontend Developer">
+
+            <label class="input-label">🏢 Industry</label>
+            <input type="text" id="industryInput" class="input-box" placeholder="e.g. IT, Finance, Healthcare">
+
+            <button class="generate-btn" onclick="generateRoadmap()">✨ Generate Roadmap</button>
+
+        </div>
+
+        <div id="roadmapResult" class="result-box"></div>
+
+    </div>
+
+</section>
+
+
+    <!-- ASSESSMENT PAGE
+    <section id="assessment" class="page">
+        <h1>Skill Assessment</h1>
+        <p>Feature coming soon…</p>
+    </section>
+ -->
+  <!-- CHATBOT BUTTON -->
+<div class="chat-btn" onclick="toggleChatbot()">💬</div>
+
+<!-- CHATBOT PANEL -->
+<div class="chatbox" id="chatbox">
+
+    <div class="chat-header">AI Chatbot</div>
+
+    <div class="chat-body" id="chatBody">
+        <p>Hello! How can I help you today?</p>
+    </div>
+
+    <div class="chat-footer">
+        <input type="text" id="chatInput" placeholder="Type your message...">
+        <button onclick="sendChat()">Send</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="chatbot.js"></script>
+
+</body>
+</html>

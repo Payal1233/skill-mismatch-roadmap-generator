@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Assessment - Premium</title>
+    <link rel="stylesheet" href="assessment.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h2 class="logo">Skill Mismatch</h2>
+    <button class="back-btn" onclick="goBack()">⬅ Back</button>
+</nav>
+
+<section class="assessment-section">
+
+    <div class="assessment-header">
+        <h1>Skill Assessment Test 🧠</h1>
+        <p>Answer all questions to calculate your skill score.</p>
+    </div>
+
+    <!-- Animated progress circle -->
+    <div class="circle-box">
+        <div class="circle">
+            <div class="inner-circle">
+                <span id="circleValue">0%</span>
+            </div>
+        </div>
+    </div>
+
+    <form id="quizForm" class="quiz-form">
+
+        <!-- Premium card style questions -->
+        <div class="question-card">
+            <h3>1. Full form of HTML?</h3>
+            <label><input type="radio" name="q1" value="correct"> HyperText Markup Language</label>
+            <label><input type="radio" name="q1" value="wrong"> High Tool Making Language</label>
+            <label><input type="radio" name="q1" value="wrong"> Home Text Made Language</label>
+        </div>
+
+        <div class="question-card">
+            <h3>2.What is the use of CSS?</h3>
+            <label><input type="radio" name="q2" value="correct"> Styling web pages</label>
+            <label><input type="radio" name="q2" value="wrong"> Server development</label>
+            <label><input type="radio" name="q2" value="wrong"> Internet speed</label>
+        </div>
+
+        <div class="question-card">
+            <h3>3.What is the use of javaScript?</h3>
+            <label><input type="radio" name="q3" value="correct"> Web interaction & logic</label>
+            <label><input type="radio" name="q3" value="wrong"> Database design</label>
+            <label><input type="radio" name="q3" value="wrong"> Image editing</label>
+        </div>
+
+        <button type="button" class="submit-btn" onclick="calculateScore()">✨ Submit Test</button>
+    </form>
+
+    <!-- Result Popup -->
+    <div id="resultPopup" class="popup">
+        <div class="popup-content">
+            <h2 id="scoreTitle"></h2>
+            <p id="scoreMessage"></p>
+            <button onclick="closePopup()">OK</button>
+        </div>
+    </div>
+
+</section>
+
+<script src="assessment.js"></script>
+</body>
+</html>

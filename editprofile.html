@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Profile</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h2 class="logo">Skill Mismatch</h2>
+    <ul>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="profile.html">Back to Profile</a></li>
+    </ul>
+</nav>
+
+<div class="profile-container">
+
+    <div class="profile-card">
+
+        <h2>Edit Your Profile</h2>
+
+        <label>Full Name</label>
+        <input type="text" id="editName">
+
+        <label>Email</label>
+        <input type="email" id="editEmail">
+
+        <label>Career Goal</label>
+        <input type="text" id="editGoal">
+
+        <label>Industry</label>
+        <input type="text" id="editIndustry">
+
+        <button class="edit-btn" onclick="saveProfile()">Save Changes</button>
+
+    </div>
+
+</div>
+
+<script src="edit-profile.js"></script>
+</body>
+</html>

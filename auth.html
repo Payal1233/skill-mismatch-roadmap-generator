@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Signup - Skill Mismatch</title>
+    <link rel="stylesheet" href="auth.css">
+</head>
+
+<body>
+
+<div class="auth-wrapper">
+
+    <div class="auth-card">
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <div id="loginTab" class="tab active" onclick="showLogin()">Login</div>
+            <div id="signupTab" class="tab" onclick="showSignup()">Signup</div>
+        </div>
+
+        <!-- LOGIN FORM -->
+        <div id="loginBox" class="form-box active">
+            <h2>Welcome Back 👋</h2>
+            <p class="subtitle">Login to continue your learning journey</p>
+
+            <input type="email" id="loginEmail" placeholder="Email Address">
+            <input type="password" id="loginPassword" placeholder="Password">
+
+            <button class="btn-primary" onclick="loginUser()">Login</button>
+
+            <p class="small" onclick="showSignup()">Don't have an account? <span>Signup</span></p>
+            <p class="back" onclick="goHome()">⬅ Back to Home</p>
+        </div>
+
+        <!-- SIGNUP FORM -->
+        <div id="signupBox" class="form-box">
+            <h2>Create Account ✨</h2>
+            <p class="subtitle">Start your personalized skill journey</p>
+
+            <input type="text" id="signupName" placeholder="Full Name">
+            <input type="email" id="signupEmail" placeholder="Email Address">
+            <input type="password" id="signupPassword" placeholder="Create Password">
+
+            <button class="btn-primary" onclick="signupUser()">Signup</button>
+
+            <p class="small" onclick="showLogin()">Already have an account? <span>Login</span></p>
+            <p class="back" onclick="goHome()">⬅ Back to Home</p>
+        </div>
+
+    </div>
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>

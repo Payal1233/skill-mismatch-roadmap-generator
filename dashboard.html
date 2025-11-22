@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Skill Mismatch</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h2 class="logo">Skill Mismatch</h2>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+</nav>
+
+<section class="dashboard">
+
+    <h1 class="welcome">Hello, <span id="username"></span> 👋</h1>
+    <p class="subtitle">Here is your personalized learning dashboard</p>
+
+    <!-- Hero Section -->
+    <div class="hero-box">
+        <h2>Your Skill Journey Starts Today</h2>
+        <p>Track your roadmap progress & grow every day.</p>
+        <button class="hero-btn" onclick="gotoRoadmap()">Generate Roadmap 🚀</button>
+    </div>
+
+    <!-- Cards Grid -->
+    <div class="card-container">
+        <div class="fancy-card" onclick="gotoRoadmap()">
+            <div class="icon">📘</div>
+            <h3>Roadmap Generator</h3>
+            <p>AI-powered learning roadmap made for you.</p>
+        </div>
+
+        <div class="fancy-card" onclick="gotoAssessment()">
+            <div class="icon">🧠</div>
+            <h3>Skill Assessment</h3>
+            <p>Analyze your skill gaps instantly.</p>
+        </div>
+
+        <div class="fancy-card">
+            <div class="icon">📊</div>
+            <h3>Your Progress</h3>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <p class="progress-text">Keep learning to boost your growth!</p>
+        </div>
+
+        <div class="fancy-card">
+            <div class="icon">💬</div>
+            <h3>AI Assistant</h3>
+            <p>Ask your AI buddy anything related to skills.</p>
+        </div>
+     <!-- ⭐ NEW PROFILE CARD (Correctly Added) -->
+    <div class="fancy-card" onclick="window.location.href='profile.html'">
+        <div class="icon">👤</div>
+        <h3>Your Profile</h3>
+        <p>View your details, goals & skill level.</p>
+    </div>
+    </div>
+<!-- ⭐ ADD AI SUGGESTION BOX HERE -->
+<div class="suggestion-box">
+    <h3>AI Suggestions For You</h3>
+    <p id="aiSuggestText">Loading suggestions...</p>
+</div>
+
+</section>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>
+

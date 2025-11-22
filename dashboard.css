@@ -1,0 +1,204 @@
+/* Background */
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    min-height: 100vh;
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 25px;
+    color: white;
+}
+
+.logout-btn {
+    padding: 8px 18px;
+    background: #ffffff;
+    color: #1f1c2c;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #e6e6e6;
+}
+
+/* Dashboard Text */
+.dashboard {
+    text-align: center;
+    padding: 20px;
+}
+
+.welcome {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.subtitle {
+    color: #ddd;
+    margin-bottom: 40px;
+}
+
+/* Premium Hero Box */
+.hero-box {
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(12px);
+    padding: 25px;
+    border-radius: 20px;
+    margin: 20px auto 45px;
+    max-width: 600px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.hero-box h2 {
+    margin-bottom: 10px;
+}
+
+.hero-btn {
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #fff;
+    color: #1f1c2c;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #e6e6e6;
+}
+
+/* Cards Grid */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    padding: 0 25px 40px;
+}
+
+/* Fancy Cards */
+.fancy-card {
+    background: rgba(255, 255, 255, 0.18);
+    padding: 25px;
+    border-radius: 18px;
+    text-align: left;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 25px rgba(0,0,0,0.4);
+    cursor: pointer;
+    transition: 0.4s;
+    transform: translateY(0);
+}
+
+.fancy-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 40px rgba(0,0,0,0.5);
+}
+
+.icon {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+/* Progress Bar */
+.progress-bar {
+    height: 10px;
+    background: rgba(255,255,255,0.4);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.progress-fill {
+    height: 10px;
+    width: 60%;
+    background: #fff;
+    border-radius: 10px;
+    transition: width 1s ease-in-out;
+}
+
+.progress-text {
+    font-size: 14px;
+    color: #eee;
+}
+.suggestion-box {
+    margin: 30px auto;
+    padding: 20px;
+    max-width: 600px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.suggestion-box h3 {
+    margin-bottom: 10px;
+}
+/* PREMIUM AI SUGGESTION BOX */
+.suggestion-box {
+    width: 80%;
+    margin: 40px auto 0;
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    animation: fadeIn 0.6s ease;
+}
+
+.suggestion-box h3 {
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 0 0 5px rgba(255,255,255,0.4);
+}
+
+#aiSuggestText {
+    font-size: 1.1rem;
+    color: #e9e9e9;
+    font-weight: 500;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.suggestion-box {
+    width: 85%;
+    margin: 45px auto;
+    padding: 28px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(14px);
+    animation: fadeInUp 0.6s ease;
+    text-align: center;
+    box-shadow: 0 0 18px rgba(255,255,255,0.25);
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.suggestion-box h3 {
+    color: #fff;
+    font-size: 1.5rem;
+    text-shadow: 0 0 5px rgba(255,255,255,0.6);
+    margin-bottom: 8px;
+}
+
+#aiSuggestText {
+    font-size: 1.15rem;
+    color: #eaeaea;
+}
+
+@keyframes fadeInUp {
+    from { opacity:0; transform:translateY(30px); }
+    to { opacity:1; transform:translateY(0); }
+}
